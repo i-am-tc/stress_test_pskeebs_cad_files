@@ -1,0 +1,205 @@
+2026-02-14T08:42:22.316088Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T08:42:22.316115Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T08:42:22.316120Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T08:42:22.316123Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T08:45:47.628883Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T08:45:47.628905Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T08:45:47.628910Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T08:45:47.628913Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T08:48:22.532346Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T08:48:22.532367Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T08:48:22.532372Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T08:48:22.532375Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T08:50:18.678809Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T08:50:18.679247Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T08:50:18.679262Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T08:50:18.679265Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T08:52:42.332730Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T08:52:42.332755Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T08:52:42.332763Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T08:52:42.332767Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T08:53:29.389975Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T08:53:29.389995Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T08:53:29.390001Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T08:53:29.390004Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T08:56:51.614109Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T08:56:51.614130Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T08:56:51.614138Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T08:56:51.614142Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T08:56:51.614166Z  INFO ralph_core::event_loop: Injecting scratchpad (602 chars) into prompt
+2026-02-14T09:00:47.720779Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:00:47.720802Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T09:00:47.720813Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T09:00:47.720815Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T09:00:47.720836Z  INFO ralph_core::event_loop: Injecting scratchpad (1150 chars) into prompt
+2026-02-14T09:02:59.201122Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:02:59.201144Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T09:02:59.201149Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T09:02:59.201151Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T09:02:59.201174Z  INFO ralph_core::event_loop: Injecting scratchpad (1896 chars) into prompt
+2026-02-14T09:04:49.088759Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:04:49.088782Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T09:04:49.088787Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T09:04:49.088789Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T09:04:49.088808Z  INFO ralph_core::event_loop: Injecting scratchpad (2288 chars) into prompt
+2026-02-14T09:06:56.483667Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:06:56.483702Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T09:06:56.483712Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T09:06:56.483715Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T09:06:56.483747Z  INFO ralph_core::event_loop: Injecting scratchpad (3261 chars) into prompt
+2026-02-14T09:11:54.615609Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:11:54.615632Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T09:11:54.615637Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T09:11:54.615640Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T09:11:54.615663Z  INFO ralph_core::event_loop: Injecting scratchpad (4135 chars) into prompt
+2026-02-14T09:13:56.743073Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:13:56.743094Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: false)
+2026-02-14T09:13:56.743099Z  INFO ralph_core::event_loop: Successfully loaded 0 memories from store
+2026-02-14T09:13:56.743102Z  INFO ralph_core::event_loop: Memory store is empty - no memories to inject
+2026-02-14T09:13:56.743127Z  INFO ralph_core::event_loop: Injecting scratchpad (5879 chars) into prompt
+2026-02-14T09:23:09.271171Z  INFO ralph_core::event_loop: Persisted human guidance to scratchpad count=1
+2026-02-14T09:23:09.271225Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:23:09.271234Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T09:23:09.327994Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T09:23:09.328018Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T09:23:09.328060Z  INFO ralph_core::event_loop: Injecting scratchpad (6969 chars) into prompt
+2026-02-14T09:27:00.249199Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:27:00.249223Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T09:27:00.249277Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T09:27:00.249283Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T09:27:00.249307Z  INFO ralph_core::event_loop: Injecting scratchpad (8115 chars) into prompt
+2026-02-14T09:33:45.425877Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:33:45.425897Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T09:33:45.425954Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T09:33:45.425960Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T09:33:45.425989Z  INFO ralph_core::event_loop: Injecting scratchpad (9430 chars) into prompt
+2026-02-14T09:39:04.007718Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:39:04.007743Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T09:39:04.007807Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T09:39:04.007813Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T09:39:04.007836Z  INFO ralph_core::event_loop: Injecting scratchpad (10322 chars) into prompt
+2026-02-14T09:53:08.193268Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:53:08.193292Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T09:53:08.193351Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T09:53:08.193357Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T09:53:08.193384Z  INFO ralph_core::event_loop: Injecting scratchpad (11209 chars) into prompt
+2026-02-14T09:58:14.824126Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T09:58:14.824171Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T09:58:14.824242Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T09:58:14.824250Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T09:58:14.824277Z  INFO ralph_core::event_loop: Injecting scratchpad (12024 chars) into prompt
+2026-02-14T10:19:01.054242Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T10:19:01.054265Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T10:19:01.054324Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T10:19:01.054331Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T10:19:01.054354Z  INFO ralph_core::event_loop: Injecting scratchpad (12976 chars) into prompt
+2026-02-14T10:23:07.782155Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T10:23:07.782179Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T10:23:07.782247Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T10:23:07.782253Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T10:23:07.782280Z  INFO ralph_core::event_loop: Injecting scratchpad (14007 chars) into prompt
+2026-02-14T10:26:55.977263Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T10:26:55.977503Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T10:26:55.977567Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T10:26:55.977573Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T10:26:55.977597Z  INFO ralph_core::event_loop: Injecting scratchpad (15079 chars) into prompt
+2026-02-14T10:33:44.568700Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T10:33:44.568724Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T10:33:44.568787Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T10:33:44.568793Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T10:33:44.568817Z  INFO ralph_core::event_loop: Injecting scratchpad (15783 chars) into prompt
+2026-02-14T10:53:59.229678Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T10:53:59.229706Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T10:53:59.229775Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T10:53:59.229781Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T10:53:59.229808Z  INFO ralph_core::event_loop: Injecting scratchpad (16166 chars) into prompt
+2026-02-14T10:58:17.425979Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T10:58:17.426004Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T10:58:17.426065Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T10:58:17.426071Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T10:58:17.426102Z  INFO ralph_core::event_loop: Injecting scratchpad (16166 chars) into prompt
+2026-02-14T11:07:12.163369Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T11:07:12.163393Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T11:07:12.163454Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T11:07:12.163460Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T11:07:12.163496Z  INFO ralph_core::event_loop: Injecting scratchpad (16172 chars) into prompt
+2026-02-14T11:15:25.339883Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T11:15:25.339906Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T11:15:25.339968Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T11:15:25.339974Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T11:15:25.340013Z  INFO ralph_core::event_loop: Injecting scratchpad (16437 chars) into prompt
+2026-02-14T11:19:08.252039Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T11:19:08.252063Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T11:19:08.252123Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T11:19:08.252130Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T11:19:08.252173Z  INFO ralph_core::event_loop: Injecting scratchpad (16522 chars) into prompt
+2026-02-14T11:25:29.156068Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T11:25:29.156094Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T11:25:29.156157Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T11:25:29.156163Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T11:25:29.156198Z  INFO ralph_core::event_loop: Injecting scratchpad (16522 chars) into prompt
+2026-02-14T11:27:27.687293Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T11:27:27.687320Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T11:27:27.687389Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T11:27:27.687395Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T11:27:27.687435Z  INFO ralph_core::event_loop: Injecting scratchpad (16616 chars) into prompt
+2026-02-14T11:30:26.582084Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T11:30:26.582501Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T11:30:26.582572Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T11:30:26.582579Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T11:30:26.582621Z  INFO ralph_core::event_loop: Injecting scratchpad (16608 chars) into prompt
+2026-02-14T11:41:54.880230Z  INFO ralph_core::event_loop: Persisted human guidance to scratchpad count=1
+2026-02-14T11:41:54.880291Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T11:41:54.880300Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T11:41:54.880360Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T11:41:54.880366Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T11:41:54.880419Z  INFO ralph_core::event_loop: Injecting scratchpad (16807 chars) into prompt
+2026-02-14T11:46:05.031874Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T11:46:05.031897Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T11:46:05.031974Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T11:46:05.031980Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T11:46:05.032031Z  INFO ralph_core::event_loop: Injecting scratchpad (17086 chars) into prompt
+2026-02-14T11:50:37.559208Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T11:50:37.559238Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T11:50:37.559298Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T11:50:37.559304Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T11:50:37.559347Z  INFO ralph_core::event_loop: Injecting scratchpad (17215 chars) into prompt
+2026-02-14T11:52:16.215248Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T11:52:16.215270Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T11:52:16.215332Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T11:52:16.215337Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T11:52:16.215386Z  INFO ralph_core::event_loop: Injecting scratchpad (17442 chars) into prompt
+2026-02-14T11:52:16.215433Z  INFO ralph_core::event_loop: Injecting ready tasks (1 ready, 1 open, 0 closed) into prompt
+2026-02-14T12:04:28.536177Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T12:04:28.536199Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T12:04:28.536262Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T12:04:28.536268Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T12:04:28.536317Z  INFO ralph_core::event_loop: Injecting scratchpad (17730 chars) into prompt
+2026-02-14T12:04:28.536349Z  INFO ralph_core::event_loop: Injecting ready tasks (0 ready, 0 open, 1 closed) into prompt
+2026-02-14T12:14:28.485175Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T12:14:28.485200Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T12:14:28.485262Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T12:14:28.485268Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T12:14:28.485319Z  INFO ralph_core::event_loop: Injecting scratchpad (17978 chars) into prompt
+2026-02-14T12:14:28.485355Z  INFO ralph_core::event_loop: Injecting ready tasks (0 ready, 0 open, 1 closed) into prompt
+2026-02-14T12:19:14.321183Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T12:19:14.321210Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T12:19:14.321279Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T12:19:14.321287Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T12:19:14.321354Z  INFO ralph_core::event_loop: Injecting scratchpad (18061 chars) into prompt
+2026-02-14T12:19:14.321401Z  INFO ralph_core::event_loop: Injecting ready tasks (0 ready, 0 open, 1 closed) into prompt
+2026-02-14T12:24:38.063111Z  INFO ralph_core::event_loop: Memory injection check: enabled=true, inject=Auto, workspace_root="/home/tc/git_repo/pskeebs_cad_files"
+2026-02-14T12:24:38.063134Z  INFO ralph_core::event_loop: Looking for memories at: "/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/memories.md" (exists: true)
+2026-02-14T12:24:38.063197Z  INFO ralph_core::event_loop: Successfully loaded 1 memories from store
+2026-02-14T12:24:38.063203Z  INFO ralph_core::event_loop: Injecting 1 memories (377 chars) into prompt
+2026-02-14T12:24:38.063260Z  INFO ralph_core::event_loop: Injecting scratchpad (18246 chars) into prompt
+2026-02-14T12:24:38.063311Z  INFO ralph_core::event_loop: Injecting ready tasks (0 ready, 0 open, 1 closed) into prompt
+2026-02-14T12:25:37.532350Z  INFO ralph_core::event_loop: Completion event detected in JSONL topic=LOOP_COMPLETE
+2026-02-14T12:25:37.532408Z  INFO ralph_core::event_loop: Completion event detected - terminating
+2026-02-14T12:25:37.532415Z  INFO ralph::loop_runner: Completion event LOOP_COMPLETE detected.
+2026-02-14T12:25:37.532430Z  INFO ralph_core::event_loop: Wrapping up: completed. 39 iterations in 3h 43m 15s. reason=completed iterations=39 duration=3h 43m 15s
+2026-02-14T12:25:37.534475Z  INFO ralph_core::landing: Beginning landing sequence loop_id=primary
+2026-02-14T12:25:37.994427Z  INFO ralph_core::landing: Auto-committed changes during landing loop_id=primary commit=Some("3619ebe642ad7f68cb0b0510d037aa1f99edc754") files=87
+2026-02-14T12:25:38.007996Z  INFO ralph_core::landing: Generated handoff file loop_id=primary path=/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/handoff.md completed=1 open=0
+2026-02-14T12:25:38.854358Z  INFO ralph_core::loop_completion: Landing completed with auto-commit commit=Some("3619ebe642ad7f68cb0b0510d037aa1f99edc754") handoff=/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/handoff.md
+2026-02-14T12:25:38.854375Z  INFO ralph::loop_runner: Primary loop landed successfully committed=true handoff=/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/handoff.md open_tasks=0

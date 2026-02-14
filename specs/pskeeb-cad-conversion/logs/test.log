@@ -1,0 +1,5 @@
+tests/test_project_setup.py::TestProjectStructure::test_tests_package_exists PASSED [ 96%]
+tests/test_project_setup.py::TestProjectStructure::test_openscad_output_directory_exists PASSED [ 98%]
+tests/test_project_setup.py::TestProjectStructure::test_src_importable PASSED [100%]
+
+============================== 58 passed in 4.80s ==============================
