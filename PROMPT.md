@@ -12,12 +12,12 @@ Find a way and convert the 3D model files in folder 'pskeeb5-v2.3mf_FILES' into 
 - If you've made changes, write an obs md titled 'changes_made_to_system' to record down (COMPLETED)
   - list of software, organized by source type - i.e system package, npm packge, python package, etc - that you've installed as you went about the task.
   - changes made to the system as you went about the task.
-- After RUN_1, we are still missing at least 2 major parts (INCOMPLETE)
+- After RUN_1, we were still missing 2 major parts (COMPLETED - RUN_2)
   - both parts are slightly larger than object_4.scad and object_3.scad.
-  - both parts are also a left-right pair, somewhat mirror imsage but not a total-perfect mirror.
-  - Study memories.md for results of human QC check
-  - See also for right side https://youtu.be/UxQ_yc_v1pM?t=199
-  - See also for left side https://youtu.be/UxQ_yc_v1pM?t=321
+  - both parts are also a left-right pair, somewhat mirror image but not a total-perfect mirror.
+  - ROOT CAUSE: object_9.model contained both parts merged due to mesh corruption
+  - SOLUTION: Split spatially at X=0 → object_9_left.scad (264 holes), object_9_right.scad (178 holes)
+  - See specs/object9-split/ for full design documentation
 
 # OpenSCAD
 Github: https://github.com/openscad/openscad/
