@@ -34,6 +34,10 @@ object_9.scad
 
 ## Patterns
 
+### mem-1771090936-d447
+> object_9 contains 2 merged PCB parts: hole X-coordinates cluster in LEFT (-55 to -13) and RIGHT (+26 to +52). Mesh corruption evident (hole_28_diameter=12M mm). Split spatially at X≈0 to recover both missing parts.
+<!-- tags: 3mf, openscad, mesh, object_9 | created: 2026-02-14 -->
+
 ## Decisions
 
 ## Fixes
