@@ -85,3 +85,7 @@
 2026-02-14T19:05:41.142380Z  INFO ralph::loop_runner: Completion event LOOP_COMPLETE detected.
 2026-02-14T19:05:41.142391Z  INFO ralph_core::event_loop: Wrapping up: completed. 16 iterations in 1h 32m 37s. reason=completed iterations=16 duration=1h 32m 37s
 2026-02-14T19:05:41.144362Z  INFO ralph_core::landing: Beginning landing sequence loop_id=primary
+2026-02-14T19:05:41.160086Z  INFO ralph_core::landing: Auto-committed changes during landing loop_id=primary commit=Some("f3fc47452aa62bfd2d59ec550a47a392924fce36") files=13
+2026-02-14T19:05:42.133220Z  INFO ralph_core::landing: Generated handoff file loop_id=primary path=/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/handoff.md completed=0 open=0
+2026-02-14T19:05:42.135572Z  INFO ralph_core::loop_completion: Landing completed with auto-commit commit=Some("f3fc47452aa62bfd2d59ec550a47a392924fce36") handoff=/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/handoff.md
+2026-02-14T19:05:42.135583Z  INFO ralph::loop_runner: Primary loop landed successfully committed=true handoff=/home/tc/git_repo/pskeebs_cad_files/.ralph/agent/handoff.md open_tasks=0
